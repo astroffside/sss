@@ -1,6 +1,8 @@
-# Campus Companion - MAD2 Laboratory Exercise 3
+# Campus Companion - MAD2 Laboratory Exercises 3 and 6
 
 UIKit implementation of custom table cells, reusable announcement rows, and row-to-detail navigation.
+
+Exercise 6 adds a Profile button with a photo picker, a locally saved JPEG profile photo, a campus map, and the distance from the user's current location. The campus coordinate can be changed in `ViewController.swift`. Location requires permission and a simulated or physical device location.
 
 ## Requirements covered
 
